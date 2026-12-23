@@ -1,6 +1,13 @@
-> **Project status:** educational / portfolio prototype. It demonstrates multi-format document ingestion and hybrid retrieval; verify important answers against the source documents.
-
 # Advanced RAG Document Assistant
+
+## Explore sources and search with or without a model
+
+Select active documents and inspect their text. Keyword mode needs no model or API. Hybrid ranking evaluates lexical matches across all passages. Groq summaries are opt-in per form setting. Verify generated citations against the numbered excerpts. The last ten searches are held in session memory and reset on source or search mode changes. Use trusted files and Drive shares only. The 25 MiB selection limit applies after download.
+
+Run `python -m unittest test_retrieval` for ranking and URL checks. Three tests passed and the app compiled. Live Drive, Streamlit and model integrations were not exercised.
+
+
+> **Project status:** educational / portfolio prototype. It demonstrates multi-format document ingestion and hybrid retrieval; verify important answers against the source documents.
 
 A simple Streamlit RAG-style document assistant using:
 
@@ -14,7 +21,7 @@ A simple Streamlit RAG-style document assistant using:
 - **Groq** for question answering
 - **Google Drive** as an additional document source
 
-The code is intentionally kept in one `app.py` file so it is easy to study and explain.
+The UI and ingestion live in `app.py`. Local ranking and Drive URL checks live in `retrieval.py`.
 
 ## Project files
 
